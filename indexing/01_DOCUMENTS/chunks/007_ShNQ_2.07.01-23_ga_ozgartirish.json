@@ -1,0 +1,36 @@
+{
+    "document_id": "f7fdd4a6b2effea31485581b1dcb38acb15ee6e3bfe6593727e0421fa7529095",
+    "source_file": "007_ShNQ_2.07.01-23_ga_ozgartirish.json",
+    "document_code": "SHNQ 2.07.01-23",
+    "document_title": null,
+    "total_chunks": 2,
+    "chunk_settings": {
+        "chunk_size": 1200,
+        "chunk_overlap": 150,
+        "min_chunk_size": 100
+    },
+    "chunks": [
+        {
+            "chunk_id": "b9642b5925a8f61439130d4faa10bd737db149f2c9bcfa1b0660d29867b57813",
+            "document_id": "f7fdd4a6b2effea31485581b1dcb38acb15ee6e3bfe6593727e0421fa7529095",
+            "document_code": "SHNQ 2.07.01-23",
+            "document_title": null,
+            "document_year": 2026,
+            "pdf_page_number": 1,
+            "chunk_index": 1,
+            "text": "OʻZBEKISTON RESPUBLIKASI QURILISH VA UY-JOY KOMMUNAL XOʻJALIGI VAZIRINING BUYRUGʻI SHNQ 2.07.01-23 \"AHOLI PUNKTLARINING HUDUDLARINI RIVOJLANTIRISH VA QURISHNI SHAHARSOZLIK JIHATIDAN REJALASHTIRISH\" SHAHARSOZLIK NORMALARI VA QOIDALARIGA QOʻSHIMCHA KIRITISH TOʻGʻRISIDA [Oʻzbekiston Respublikasi Adliya vazirligi tomonidan 2026-yil 26-yanvarda hisobga olindi, hisob raqami 383] Oʻzbekiston Respublikasining Shaharsozlik kodeksiga muvofiq buyuraman: 1. ShNQ 2.07.01-23 \"Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish\" shaharsozlik normalari va qoidalarining (hisob raqami 261, 2024-yil 24-iyun) 474-bandi quyidagi mazmundagi xatboshi bilan toʻldirilsin: \"Toshkent shahri hududida qurilishi rejalashtirilayotgan balandligi yer yuzasidan 12 m va undan yuqori yoki umumiy maydoni 500 m2 va undan katta boʻlgan yakka tartibdagi uy-joylar, shuningdek umumiy hajmi 300 m3 va undan ortiq boʻlgan noturar joy binolari (sanoat obyektlari bundan mustasno) loyihalashtirilayotganda bino umumiy maydonining har 100 kvadrat metriga kamida bitta daraxt va ikkita buta koʻchatlari ekilishi lozim.\". 2.",
+            "character_count": 1133
+        },
+        {
+            "chunk_id": "6dde6bb5d4b8bdb42cfa50879e010afce2f77d6d07d8cd249060bf74fd05a8d2",
+            "document_id": "f7fdd4a6b2effea31485581b1dcb38acb15ee6e3bfe6593727e0421fa7529095",
+            "document_code": "SHNQ 2.07.01-23",
+            "document_title": null,
+            "document_year": 2026,
+            "pdf_page_number": 1,
+            "chunk_index": 2,
+            "text": "mustasno) loyihalashtirilayotganda bino umumiy maydonining har 100 kvadrat metriga kamida bitta daraxt va ikkita buta koʻchatlari ekilishi lozim.\". 2.\n\nMazkur buyruq Oʻzbekiston Respublikasi Ekologiya va iqlim oʻzgarishi milliy qoʻmitasi bilan kelishilgan. 3. Mazkur buyruq rasmiy eʼlon qilingan kundan eʼtiboran kuchga kiradi. Vazir SH. XIDOYATOV Toshkent sh., 2026-yil 21-yanvar, 01/2-3-son Kelishildi: Ekologiya va iqlim oʻzgarishi milliy qoʻmitasi raisi A. ABDUXAKIMOV 2025-yil 26-dekabr",
+            "character_count": 491
+        }
+    ]
+}
