@@ -1,0 +1,31 @@
+# TACTIQ — indexing pipeline dependencies (tested with Python 3.11 on Windows, CPU).
+# Only what the current implementation uses. Future modules add their own dependencies.
+
+# Document loading
+pymupdf==2.1
+python-docx==1.2.0
+
+# Tokenizer + embeddings (installs torch as a dependency)
+sentence-transformers==6.2.0
+transformers==5.22.1
+
+# Vector database client
+qdrant-client==1.20.0
+
+# Configuration
+python-dotenv>=0.21
+
+# Testing
+pytest>=7.4
+
+# Retrieval & Generation: one client for Qwen (Ollama), Groq and Gemini (OpenAI-compatible APIs)
+openai==3.48.0
+
+# UI backend (FastAPI)
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
+
+# Online Evaluation: Phoenix tracing (Evaluation/Online/02_integration)
+arize-phoenix-otel==0.17.4
+openinference-instrumentation-openai==0.1.81
