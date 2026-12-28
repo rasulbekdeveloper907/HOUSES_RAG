@@ -1,0 +1,24 @@
+{
+    "document_id": "ad25379a9d6ba096ff4f616b6740ca97e3245c42d7bb2c7302998c684ea1bf12",
+    "source_file": "013_SHNQ_2.07.05-19.json",
+    "document_code": "ШНҚ 2.07.05-19",
+    "title": null,
+    "year": 2019,
+    "structure": {
+        "chapters": [],
+        "clauses": []
+    },
+    "statistics": {
+        "total_characters": 80106,
+        "chapters_found": 0,
+        "clauses_found": 0
+    },
+    "review": {
+        "needs_review": true,
+        "missing_fields": [
+            "title"
+        ],
+        "extraction_method": "regex_heuristics"
+    },
+    "extracted_at": "2026-12-28T12:44:31"
+}

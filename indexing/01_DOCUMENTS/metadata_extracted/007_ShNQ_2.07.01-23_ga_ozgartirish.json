@@ -1,0 +1,24 @@
+{
+    "document_id": "f7fdd4a6b2effea31485581b1dcb38acb15ee6e3bfe6593727e0421fa7529095",
+    "source_file": "007_ShNQ_2.07.01-23_ga_ozgartirish.json",
+    "document_code": "SHNQ 2.07.01-23",
+    "title": null,
+    "year": 2026,
+    "structure": {
+        "chapters": [],
+        "clauses": []
+    },
+    "statistics": {
+        "total_characters": 1473,
+        "chapters_found": 0,
+        "clauses_found": 0
+    },
+    "review": {
+        "needs_review": true,
+        "missing_fields": [
+            "title"
+        ],
+        "extraction_method": "regex_heuristics"
+    },
+    "extracted_at": "2026-12-28T12:44:31"
+}

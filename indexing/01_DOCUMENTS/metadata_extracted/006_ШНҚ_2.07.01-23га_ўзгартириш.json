@@ -1,0 +1,22 @@
+{
+    "document_id": "afe2357cfdab6ddee836b0781a89d381530a7631e01991d441f952feb5663a6c",
+    "source_file": "006_ШНҚ_2.07.01-23га_ўзгартириш.json",
+    "document_code": "ShNQ 2.07.01-23",
+    "title": "Vazir 19-Noyabr 2025-yil TASHPULATOV AZIZ ANVAROVICH Vazir 17-Noyabr 2025-yil KUDRATXODJAYEV BOTIR BAXROMOVICH Vazir 06-Noyabr 2025-yil MAXKAMOV ILXOM RUSTAMOVICH 2",
+    "year": 2025,
+    "structure": {
+        "chapters": [],
+        "clauses": []
+    },
+    "statistics": {
+        "total_characters": 16372,
+        "chapters_found": 0,
+        "clauses_found": 0
+    },
+    "review": {
+        "needs_review": false,
+        "missing_fields": [],
+        "extraction_method": "regex_heuristics"
+    },
+    "extracted_at": "2026-12-28T12:44:31"
+}

@@ -1,0 +1,24 @@
+{
+    "document_id": "c797b33c5f71e30a5c48130e5b4fa3c805f30a792a88dd8c4564b0ccd0e4c09b",
+    "source_file": "004_ШНҚ_2.04.07-22_га_ўзгартириш.json",
+    "document_code": "ШНҚ 2.04.07-22",
+    "title": null,
+    "year": 2025,
+    "structure": {
+        "chapters": [],
+        "clauses": []
+    },
+    "statistics": {
+        "total_characters": 27870,
+        "chapters_found": 0,
+        "clauses_found": 0
+    },
+    "review": {
+        "needs_review": true,
+        "missing_fields": [
+            "title"
+        ],
+        "extraction_method": "regex_heuristics"
+    },
+    "extracted_at": "2026-12-28T12:44:31"
+}

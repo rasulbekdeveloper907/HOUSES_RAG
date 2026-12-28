@@ -1,0 +1,24 @@
+{
+    "document_id": "e9eb55e55ec6234d1dd6338114dda61c211922d2caf0fec85351c97b01a8a298",
+    "source_file": "016_ШНҚ_2.07.06-24_3-қисм_кирил.json",
+    "document_code": "ШНҚ 2.07.06-24",
+    "title": null,
+    "year": 2025,
+    "structure": {
+        "chapters": [],
+        "clauses": []
+    },
+    "statistics": {
+        "total_characters": 20203,
+        "chapters_found": 0,
+        "clauses_found": 0
+    },
+    "review": {
+        "needs_review": true,
+        "missing_fields": [
+            "title"
+        ],
+        "extraction_method": "regex_heuristics"
+    },
+    "extracted_at": "2026-12-28T12:44:31"
+}

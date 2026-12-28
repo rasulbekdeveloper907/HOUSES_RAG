@@ -1,0 +1,24 @@
+{
+    "document_id": "fc821000b557a8e368433519cade025a17a4f14d069e9210c35b6dbb343c7559",
+    "source_file": "017_ШНҚ_2.07.07-24.json",
+    "document_code": "ШНҚ 2.07.07-24",
+    "title": null,
+    "year": 2025,
+    "structure": {
+        "chapters": [],
+        "clauses": []
+    },
+    "statistics": {
+        "total_characters": 48300,
+        "chapters_found": 0,
+        "clauses_found": 0
+    },
+    "review": {
+        "needs_review": true,
+        "missing_fields": [
+            "title"
+        ],
+        "extraction_method": "regex_heuristics"
+    },
+    "extracted_at": "2026-12-28T12:44:31"
+}

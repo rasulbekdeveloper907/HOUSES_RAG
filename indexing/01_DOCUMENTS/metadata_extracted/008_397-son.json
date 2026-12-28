@@ -1,0 +1,22 @@
+{
+    "document_id": "1c19df49eb76c7a13ab9d2d3ded580eac1e5577c94e4605220423bb1dd8ed01c",
+    "source_file": "008_397-son.json",
+    "document_code": "SHNQ 2.07.01-23",
+    "title": "Раис 26-Mart 2026-yil ABDUXAKIMOV AZIZ ABDUKAXAROVICH Rahbar 19-Mart 2026-yil ESHQUVVATOV SIROJIDDIN QORSHIBAYEVICH 2",
+    "year": 2026,
+    "structure": {
+        "chapters": [],
+        "clauses": []
+    },
+    "statistics": {
+        "total_characters": 2741,
+        "chapters_found": 0,
+        "clauses_found": 0
+    },
+    "review": {
+        "needs_review": false,
+        "missing_fields": [],
+        "extraction_method": "regex_heuristics"
+    },
+    "extracted_at": "2026-12-28T12:44:31"
+}

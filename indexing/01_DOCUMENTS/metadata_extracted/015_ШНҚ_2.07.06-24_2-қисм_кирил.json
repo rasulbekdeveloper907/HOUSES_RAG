@@ -1,0 +1,22 @@
+{
+    "document_id": "8c7bdb1c792c7b384827251714de8992e9f496b2ef10f1c464e0c3840bb132e3",
+    "source_file": "015_ШНҚ_2.07.06-24_2-қисм_кирил.json",
+    "document_code": "ШНҚ 2.07.06-24",
+    "title": "2-расм. Пиёда минтақалари (майдонлари)ни режалаштиришга намунавий лойиҳалар",
+    "year": 2025,
+    "structure": {
+        "chapters": [],
+        "clauses": []
+    },
+    "statistics": {
+        "total_characters": 22199,
+        "chapters_found": 0,
+        "clauses_found": 0
+    },
+    "review": {
+        "needs_review": false,
+        "missing_fields": [],
+        "extraction_method": "regex_heuristics"
+    },
+    "extracted_at": "2026-12-28T12:44:31"
+}

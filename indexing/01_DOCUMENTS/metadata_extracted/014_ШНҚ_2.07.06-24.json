@@ -1,0 +1,22 @@
+{
+    "document_id": "812313a5c4009cafa0c8634c0caf94d4580f76c2d1dd9ac755ff5419125b8d36",
+    "source_file": "014_ШНҚ_2.07.06-24.json",
+    "document_code": "ШНҚ 2.07.06-24",
+    "title": "2-расм. Шаҳар аҳамиятидаги магистрал кўча-йўлларнинг намунавий лойиҳаси",
+    "year": 2024,
+    "structure": {
+        "chapters": [],
+        "clauses": []
+    },
+    "statistics": {
+        "total_characters": 42775,
+        "chapters_found": 0,
+        "clauses_found": 0
+    },
+    "review": {
+        "needs_review": false,
+        "missing_fields": [],
+        "extraction_method": "regex_heuristics"
+    },
+    "extracted_at": "2026-12-28T12:44:31"
+}
