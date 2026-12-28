@@ -1,31 +1,73 @@
-# TACTIQ — indexing pipeline dependencies (tested with Python 3.11 on Windows, CPU).
-# Only what the current implementation uses. Future modules add their own dependencies.
 
-# Document loading
-pymupdf==2.1
-python-docx==1.2.0
+# ==========================================
+# HOUSES_RAG - REQUIREMENTS
+# ==========================================
 
-# Tokenizer + embeddings (installs torch as a dependency)
-sentence-transformers==6.2.0
-transformers==5.22.1
+# 1. PDF DOCUMENT PROCESSING
+PyMuPDF
+pypdf
+pdfplumber
+Pillow
 
-# Vector database client
-qdrant-client==1.20.0
+# 2. OCR - SCANNED PDF PROCESSING
+pytesseract
+pdf2image
+opencv-python-headless
 
-# Configuration
-python-dotenv>=0.21
+# 3. DOCUMENT CLEANING & TEXT PROCESSING
+numpy
+pandas
+regex
+ftfy
+unidecode
 
-# Testing
-pytest>=7.4
+# 4. EMBEDDINGS
+sentence-transformers
+transformers
+torch
 
-# Retrieval & Generation: one client for Qwen (Ollama), Groq and Gemini (OpenAI-compatible APIs)
-openai==3.48.0
+# 5. VECTOR DATABASE
+qdrant-client
 
-# UI backend (FastAPI)
-fastapi>=0.115
-uvicorn>=0.30
-python-multipart>=0.0.9
+# 6. RETRIEVAL & RERANKING
+rank-bm25
+FlagEmbedding
 
-# Online Evaluation: Phoenix tracing (Evaluation/Online/02_integration)
-arize-phoenix-otel==0.17.4
-openinference-instrumentation-openai==0.1.81
+# 7. LLM INTEGRATION
+ollama
+openai
+
+# 8. RAG FRAMEWORK UTILITIES
+langchain-core
+langchain-text-splitters
+
+# 9. WEB UI
+streamlit
+streamlit-extras
+
+# 10. API & BACKEND
+fastapi
+uvicorn
+pydantic
+python-multipart
+
+# 11. CONFIGURATION & ENVIRONMENT
+python-dotenv
+PyYAML
+
+# 12. LOGGING & MONITORING
+loguru
+tqdm
+
+# 13. EVALUATION
+scikit-learn
+rouge-score
+
+# 14. TESTING
+pytest
+pytest-cov
+
+# 15. UTILITIES
+requests
+httpx
+tenacity
