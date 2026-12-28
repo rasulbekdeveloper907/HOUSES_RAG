@@ -1,0 +1,40 @@
+{
+    "document_id": "381b624778e3195d44b0a1aa43e4b11c99c2a7713d7c23fdf637c8b57ac821ca",
+    "document_name": "009_8308990",
+    "file_name": "009_8308990.pdf",
+    "file_type": "PDF",
+    "file_path": "C:\\Users\\Rasulbekk\\Desktop\\House_RAG\\indexing\\01_DOCUMENTS\\raw\\009_8308990.pdf",
+    "page_count": 2,
+    "total_characters": 2098,
+    "ocr_pages": 0,
+    "source": "TMSITI",
+    "processed_at": "2026-12-28T07:41:03.150060+00:00",
+    "pages": [
+        {
+            "page_number": 1,
+            "text": "1 O'ZBEKISTON RESPUBLIKASI QURILISH VA UY-JOY KOMMUNAL XO'JALIGI VAZIRINING BUYRUG'I ShNQ 2.07.01-23 \"Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish\" shaharsozlik normalari va qoidalarining 552-bandiga o'zgartirish kiritish to'g'risida O'zbekiston Respublikasining Shaharsozlik kodeksi hamda O'zbekiston Respublikasi Vazirlar Mahkamasining 2025-yil 6-maydagi 297-son \"Sog'liqni saqlash va taʼlim tashkilotlarida ichimlik suvi hamda sanitariya-gigiyena infratuzilmasini kengaytirishga qaratilgan \"Toza qo'llar\" dasturini amalga oshirish chora-tadbirlari toʻgʻrisida\"gi qaroriga muvofiq buyuraman: 1. ShNQ 2.07.01-23 \"Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish\" shaharsozlik normalari va qoidalarining (hisob raqami 261, 2024-yil 24-iyun) 552-bandi quyidagi tahrirda bayon etilsin: \"552. Aholi punktlaridagi umumiy oʻrta ta'lim tashkilotlarining oqova suvlarni chiqarib yuborish tizimi quyidagi yechimlardan biri asosida loyihalashtirilishi lozim: oqova suvlarni chiqarib yuborish tarmog'iga ulash; oqova suvlarni chiqarib yuborish tarmog'i mavjud bo'lmagan holda oqova suvlarni olib chiqib ketish yoki infiltratsiyali tizimga ulash.\". 2. Mazkur buyruq O'zbekiston Respublikasi Maktabgacha va maktab taʼlimi vazirligi, Ekologiya va iqlim oʻzgarishi milliy qoʻmitasi, Sogʻliqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qoʻmitasi hamda Vazirlar Mahkamasi huzuridagi Qurilish va uy-joy kommunal xoʻjaligi sohasida nazorat qilish inspeksiyasi bilan kelishilgan. 3. Mazkur buyruq rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi. O'ZBEKISTON RESPUBLIKASI ADLIYAVAZIRLIGIDA HISOBGA OLINDI HISOB RAQAMI: 407 2026 - yil 03 - Iyul",
+            "character_count": 1775,
+            "extraction_method": "text",
+            "needs_ocr": false,
+            "original_character_count": 1775,
+            "cleaned_character_count": 1775,
+            "is_empty": false
+        },
+        {
+            "page_number": 2,
+            "text": "2 Vazir 2026-yil 17-iyun 01/2-24-son XIDOYATOV SHERZOD SAIDJANOVICH Kelishildi: Vazirning birinchi o'rinbosari 2026-yil 14-may QUDRATOV OBIDJON NEMATOVICH Rahbar 2026-yil 6-may ESHQUVVATOV SIROJIDDIN QORSHIBAYEVICH Vazir 2026-yil 4-may KARIMOVA E'ZOZXON GAPIRJONOVNA Rais 2026-yil 30-aprel YUSUPALIYEV BAXODIR KAXRAMANOVICH",
+            "character_count": 323,
+            "extraction_method": "text",
+            "needs_ocr": false,
+            "original_character_count": 323,
+            "cleaned_character_count": 323,
+            "is_empty": false
+        }
+    ],
+    "cleaning": {
+        "status": "completed",
+        "total_pages": 2,
+        "empty_pages": 0,
+        "total_characters": 2098
+    }
+}

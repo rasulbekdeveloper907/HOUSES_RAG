@@ -1,0 +1,35 @@
+{
+    "document_id": "1c19df49eb76c7a13ab9d2d3ded580eac1e5577c94e4605220423bb1dd8ed01c",
+    "document_name": "008_397-son",
+    "file_name": "008_397-son.pdf",
+    "file_type": "PDF",
+    "file_path": "C:\\Users\\Rasulbekk\\Desktop\\House_RAG\\indexing\\01_DOCUMENTS\\raw\\008_397-son.pdf",
+    "page_count": 3,
+    "total_characters": 2739,
+    "ocr_pages": 0,
+    "source": "TMSITI",
+    "processed_at": "2026-12-28T07:41:03.137539+00:00",
+    "pages": [
+        {
+            "page_number": 1,
+            "text": "O‘ZBEKISTON RESPUBLIKASI QURILISH VA UY-JOY KOMMUNAL XO‘JALIGI VAZIRINING BUYRUG‘I Вазир 06-Aprel 2026-yil 01/2-14 son XIDOYATOV SHERZOD SAIDJANOVICH Kelishildi: O‘ZBEKISTON RESPUBLIKASI ADLIYAVAZIRLIGIDA HISOBGA OLINDI HISOB RAQAMI: 397 2026 - yil 15 - Aprel SHNQ 2.07.01-23 “Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish” shaharsozlik normalari va qoidalariga o‘zgartirishlar va qoʻshimcha kiritish to‘g‘risida O‘zbekiston Respublikasining Shaharsozlik kodeksi hamda Oʻzbekiston Respublikasi Prezidentining 2025-yil 18-noyabrdagi PQ–343-son “Oʻzbekiston Respublikasi Ekologiya va iqlim oʻzgarishi milliy qoʻmitasi faoliyatini tashkil etish chora-tadbirlari toʻgʻrisida”gi qaroriga muvofiq buyuraman: 1. SHNQ 2.07.01-23 “Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish” shaharsozlik normalari va qoidalariga (hisob raqami 261, 2024-yil 24-iyun) ilovaga muvofiq o‘zgartirishlar va qoʻshimcha kiritilsin. 2. Mazkur buyruq O‘zbekiston Respublikasi Ekologiya va iqlim oʻzgarishi milliy qoʻmitasi hamda Vazirlar Mahkamasi huzuridagi Qurilish va uy-joy kommunal xoʻjaligi sohasida nazorat qilish inspeksiyasi bilan kelishilgan. 3. Mazkur buyruq rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi. 1",
+            "character_count": 1295,
+            "extraction_method": "text",
+            "needs_ocr": false
+        },
+        {
+            "page_number": 2,
+            "text": "Раис 26-Mart 2026-yil ABDUXAKIMOV AZIZ ABDUKAXAROVICH Rahbar 19-Mart 2026-yil ESHQUVVATOV SIROJIDDIN QORSHIBAYEVICH 2",
+            "character_count": 117,
+            "extraction_method": "text",
+            "needs_ocr": false
+        },
+        {
+            "page_number": 3,
+            "text": "3 Oʻzbekiston Respublikasi qurilish va uy-joy kommunal xoʻjaligi vazirining 2026-yil 6-apreldagi 01/2-14-son buyrugʻiga ILOVA SHNQ 2.07.01-23 “Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish” shaharsozlik normalari va qoidalariga kiritilayotgan o‘zgartirishlar va qoʻshimcha 1. 1-bandning yigirma sakkizinchi xatboshisidagi “SHNQ 2.06.03-12” degan so‘zlar “SHNQ 2.06.03-21” degan so‘zlar bilan almashtirilsin. 2. Quyidagi mazmundagi 491-band bilan to‘ldirilsin: “491. Hududlarda shamol yoʻnalishining erkin harakatlanishini ta’minlash maqsadida shaharlarning bosh rejalarida ventilyatsiya yo‘laklari (koridorlari) nazarda tutilishi kerak. Bunda bino va inshootlarning (balandligi, zichligi, uzluksiz front hosil qilishi hamda boshqa parametrlari) ventilyatsiya yo‘laklarida (koridor) joylashuvi shamol yo‘nalishining erkin harakatini cheklamasligi lozim.”. 3. 495-band quyidagi tahrirda bayon etilsin: “495. Aholi punktlarini loyihalash va qurishda atmosfera havosi sifatini saqlash (PM2.5, PM10) hamda mikroiqlimni yaxshilash maqsadida aholi punktlari atrofida shamol yoʻnalishini va tezligini hisobga olgan holda shamoldan himoya qiluvchi ihotazorlar barpo etilishi lozim.”. 4. 599-banddagi “SHNQ 2.06.03-12” degan so‘zlar “SHNQ 2.06.03-21” degan so‘zlar bilan almashtirilsin.",
+            "character_count": 1327,
+            "extraction_method": "text",
+            "needs_ocr": false
+        }
+    ]
+}
